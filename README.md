@@ -94,3 +94,7 @@ If the file was written in WAL mode, produce a clean single-file copy first: `sq
 - API route handlers are in `app/api/`, one directory per resource, delegating to `lib/services/`.
 - Pages/components are plain client-side React with react-query in `app/`, `components/`, `hooks/`.
 - Add scenarios to `features/` first — the suite is the safety net that keeps your fork working.
+
+## License
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
